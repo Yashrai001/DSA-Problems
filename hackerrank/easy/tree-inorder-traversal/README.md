@@ -25,7 +25,7 @@ Print the tree's inorder traversal as a single line of space-separated values.
 **Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-27T14:06:50.397Z  
+**Submitted:** 2026-12-27T14:06:56.547Z  
 
 ```cpp
 
@@ -50,7 +50,7 @@ class Node {
     void inOrder(Node *root) {
        if(root!=nullptr){
         inOrder(root->left);
-        cout << root->data;
+        cout << root->data << " ";
         inOrder(root->right);
        }
     }
