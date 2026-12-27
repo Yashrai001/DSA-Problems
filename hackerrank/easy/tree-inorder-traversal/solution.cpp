@@ -20,7 +20,7 @@ class Node {
     void inOrder(Node *root) {
        if(root!=nullptr){
         inOrder(root->left);
-        cout << root->data;
+        cout << root->data << " ";
         inOrder(root->right);
        }
     }
